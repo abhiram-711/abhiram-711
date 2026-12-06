@@ -1,179 +1,189 @@
-<!-- ================= HERO BANNER ================= -->
 <p align="center">
-  <img src="./banner.svg" alt="Abhiram Maheshwarapu — Cybersecurity & AI Security Engineer" width="100%" />
+  <img src="./banner.svg" alt="Abhiram Maheshwarapu — Cybersecurity & Security Automation Engineer" width="100%" />
 </p>
 
-<!-- ================= TYPING TAGLINE ================= -->
 <p align="center">
   <a href="https://github.com/abhiram-711">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&color=00FF66&center=true&vCenter=true&width=720&height=45&lines=Cybersecurity+%26+AI+Security+Engineer;SOC+Automation+%C2%B7+Wazuh+%C2%B7+n8n+%C2%B7+Llama+3.3;VAPT+%C2%B7+OWASP+Top+10+%C2%B7+Burp+Suite;Threat+Detection+%26+Security+Tooling;TryHackMe+%E2%80%94+Top+6%25+Global" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&color=00FF66&center=true&vCenter=true&width=780&lines=SOC+Automation+%7C+Wazuh+%2B+n8n+SOAR+Pipelines;Threat+Detection+%26+Tier-1+Alert+Triage;MITRE+ATT%26CK+Mapping+with+LLMs;VAPT+%7C+Web%2C+Network+%26+Linux+Security;TryHackMe+Top+6%25+Global" alt="SOC Automation | Threat Detection | MITRE ATT&CK | VAPT" />
   </a>
 </p>
 
-<!-- ================= SOCIAL BADGES ================= -->
 <p align="center">
-  <a href="https://abhiram-711.github.io/My_portfolio/"><img src="https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=githubpages&logoColor=00FF66" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/abhiram-maheshwarapu"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://tryhackme.com/p/Abhirammaheshwarapu"><img src="https://img.shields.io/badge/TryHackMe-Top%206%25-212C42?style=for-the-badge&logo=tryhackme&logoColor=00FF66&labelColor=0D1117" alt="TryHackMe" /></a>
-  <a href="https://medium.com/@abhirammaheshwarapu114"><img src="https://img.shields.io/badge/Medium-0D1117?style=for-the-badge&logo=medium&logoColor=00E5FF" alt="Medium" /></a>
-  <img src="https://komarev.com/ghpvc/?username=abhiram-711&style=for-the-badge&color=00FF66&label=PROFILE+VIEWS" alt="Profile views" />
+  <a href="https://abhiram-711.github.io/My_portfolio/"><img src="https://img.shields.io/badge/-Portfolio-00E5FF?style=for-the-badge&logo=githubpages&logoColor=00E5FF&labelColor=0D1117" alt="Portfolio" /></a>
+  <a href="https://tryhackme.com/p/Abhirammaheshwarapu"><img src="https://img.shields.io/badge/-TryHackMe%20Top%206%25-00FF66?style=for-the-badge&logo=tryhackme&logoColor=00FF66&labelColor=0D1117" alt="TryHackMe" /></a>
+  <a href="https://www.linkedin.com/in/abhiram-maheshwarapu"><img src="https://img.shields.io/badge/in-LinkedIn-00E5FF?style=for-the-badge&labelColor=0D1117" alt="LinkedIn" /></a>
+  <a href="https://medium.com/@abhirammaheshwarapu114"><img src="https://img.shields.io/badge/-Medium-00FF66?style=for-the-badge&logo=medium&logoColor=00FF66&labelColor=0D1117" alt="Medium" /></a>
+  <a href="mailto:work.abhirammaheshwarapu@gmail.com"><img src="https://img.shields.io/badge/-Email-00E5FF?style=for-the-badge&logo=gmail&logoColor=00E5FF&labelColor=0D1117" alt="Email" /></a>
 </p>
 
 ---
 
-## `$ whoami`
-
-<table>
-<tr>
-<td width="62%" valign="top">
+## 🧑‍💻 About Me
 
 ```yaml
-# abhiram@sec-ops:~$ cat about_me.yml
-name:      Abhiram Maheshwarapu
-role:      Cybersecurity & AI Security Engineer
-focus:     [SOC Automation, VAPT, Threat Detection, Security Tooling]
-education: B.Tech CSE (Cybersecurity) @ SR University, Warangal (2023–2027)
-building:  AI Tier-1 SOC analyst → Wazuh + n8n + Llama 3.3
-experience:
-  - Ethical Hacking Virtual Intern — EduSkills × Palo Alto Networks
-    # VAPT · OWASP Top 10 · Burp Suite · Nmap · Wireshark · Metasploit
-certifications:
-  - Salesforce Certified AI Associate
-tryhackme:
-  rank:  Top 6% global
-  labs:  72+ (Web, Networking, Linux, Recon, PrivEsc)
+whoami:
+  name:       Abhiram Maheshwarapu
+  role:       Cybersecurity Engineer — SOC Automation · Threat Detection · VAPT
+  education:  B.Tech CSE (Cybersecurity) @ SR University, Warangal  # 2023 – 2027
+  location:   Khammam / Warangal, Telangana, India
+  focus:      [SOAR pipelines, detection engineering, MITRE ATT&CK, secure app development]
+  tryhackme:  Top 6% global · 72+ labs (Web, Networking, Linux, Recon, PrivEsc)
+  building:   LLM-assisted Tier-1 SOC automation that cuts alert noise, not corners
+  open_to:    SOC Analyst · Security Engineering · Security Automation roles
 ```
 
-I break things to learn how to defend them, then automate the defence so analysts can focus on the alerts that matter.
-
-</td>
-<td width="38%" valign="top" align="center">
-
-<a href="https://tryhackme.com/p/Abhirammaheshwarapu">
-  <img src="https://tryhackme-badges.s3.amazonaws.com/Abhirammaheshwarapu.png" alt="TryHackMe badge" width="100%" />
-</a>
-
-<br/><br/>
-
-![Top 6%](https://img.shields.io/badge/THM-Top%206%25%20Global-00FF66?style=flat-square&labelColor=0D1117)
-![72+ Labs](https://img.shields.io/badge/Labs-72%2B-00E5FF?style=flat-square&labelColor=0D1117)
-
-</td>
-</tr>
-</table>
+I build security tooling that makes a SOC faster: pipelines that ingest Wazuh alerts, kill duplicate noise, enrich with threat intel, score risk and hand analysts a MITRE ATT&CK-mapped ticket in seconds. On the offensive side I sharpen my skills on TryHackMe and in vulnerability assessment work, and I write about what I learn on [Medium](https://medium.com/@abhirammaheshwarapu114).
 
 ---
 
-## `$ ls ./featured-projects`
+## 🛡️ Featured Projects
 
-<table>
-<tr>
-<td width="50%" valign="top">
+### ⚡ [AI-SOC-Automation-Pipeline](https://github.com/abhiram-711/AI-SOC-Automation-Pipeline) — L1 SOC Automation Pipeline
 
-### 🛡️ [AI-SOC-Automation-Pipeline](https://github.com/abhiram-711/AI-SOC-Automation-Pipeline)
-An AI Tier-1 SOC analyst. Wazuh alerts arrive via webhook, n8n orchestrates enrichment, and Llama 3.3 triages each incident in real time.
+> A Wazuh → n8n SOAR pipeline that triages, enriches, scores and routes Tier-1 alerts, with an LLM mapping each incident to MITRE ATT&CK.
 
-![Wazuh](https://img.shields.io/badge/Wazuh-0D1117?style=flat-square&logoColor=00FF66)
-![n8n](https://img.shields.io/badge/n8n-0D1117?style=flat-square&logo=n8n&logoColor=EA4B71)
-![Llama 3.3](https://img.shields.io/badge/Llama%203.3-0D1117?style=flat-square&logo=meta&logoColor=00E5FF)
-![Webhooks](https://img.shields.io/badge/Webhooks-0D1117?style=flat-square)
+| **~89%** | **31** | **0–100** | **5.24 s** |
+|:---:|:---:|:---:|:---:|
+| alert-storm reduction<br/>(27 → 3 alerts) | node SOAR workflow<br/>(Wazuh → n8n) | threat scoring<br/>engine | LSASS simulation →<br/>Slack + Jira (`T1003.001`) |
 
-</td>
-<td width="50%" valign="top">
+- **Noise reduction:** SHA-256 alert fingerprinting with a 5-minute deduplication window collapses alert storms before they reach an analyst.
+- **Enrichment & scoring:** automatic VirusTotal and AbuseIPDB lookups feed a 0–100 threat score that drives triage and routing.
+- **AI-assisted mapping:** a tool-less Llama 3.3 70B (via Groq) maps alerts to MITRE ATT&CK, validated end-to-end with an Atomic Red Team LSASS credential-dump simulation.
+
+<p>
+  <img src="https://img.shields.io/badge/Wazuh-161B22?style=flat-square" alt="Wazuh" />
+  <img src="https://img.shields.io/badge/n8n-161B22?style=flat-square&logo=n8n&logoColor=00E5FF" alt="n8n" />
+  <img src="https://img.shields.io/badge/Docker-161B22?style=flat-square&logo=docker&logoColor=00E5FF" alt="Docker" />
+  <img src="https://img.shields.io/badge/Llama%203.3%2070B%20(Groq)-161B22?style=flat-square&logo=meta&logoColor=00E5FF" alt="Llama 3.3 70B" />
+  <img src="https://img.shields.io/badge/VirusTotal-161B22?style=flat-square&logo=virustotal&logoColor=00E5FF" alt="VirusTotal" />
+  <img src="https://img.shields.io/badge/AbuseIPDB-161B22?style=flat-square" alt="AbuseIPDB" />
+  <img src="https://img.shields.io/badge/Atomic%20Red%20Team-161B22?style=flat-square" alt="Atomic Red Team" />
+</p>
 
 ### 🗺️ [Community-Scam-Map-Platform](https://github.com/abhiram-711/Community-Scam-Map-Platform)
-Privacy-first scam intelligence platform with a 100-point verification engine, Sybil detection and OCR payment forensics.
 
-![Python](https://img.shields.io/badge/Python-0D1117?style=flat-square&logo=python&logoColor=00E5FF)
-![FastAPI](https://img.shields.io/badge/FastAPI-0D1117?style=flat-square&logo=fastapi&logoColor=00FF66)
-![React](https://img.shields.io/badge/React-0D1117?style=flat-square&logo=react&logoColor=00E5FF)
-![Leaflet](https://img.shields.io/badge/Leaflet-0D1117?style=flat-square&logo=leaflet&logoColor=00FF66)
-![Docker](https://img.shields.io/badge/Docker-0D1117?style=flat-square&logo=docker&logoColor=00E5FF)
+> A privacy-first scam-intelligence platform with built-in anti-abuse controls and offline receipt forensics.
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+| **Ed25519** | **100-pt** | **12-digit UTR** | **OTP 2FA** |
+|:---:|:---:|:---:|:---:|
+| signed license middleware<br/>with clock-rollback protection | Trust & Anti-Abuse engine<br/>(Sybil resistance) | offline OCR extraction to<br/>flag doctored UPI receipts | Gmail OTP + PIN-level<br/>privacy controls |
 
-### 💼 [My_portfolio](https://github.com/abhiram-711/My_portfolio)
-Personal cybersecurity portfolio: security tools, CTF writeups, and network and authentication security implementations.
+- **Licensing integrity:** Ed25519 digital-signature middleware (PyNaCl) that resists clock-rollback tampering.
+- **Anti-abuse:** a 100-point trust score that mitigates Sybil attacks through IP-subnet clustering.
+- **Forensics:** an offline, Windows-native OCR pipeline extracts 12-digit UPI UTRs to detect doctored payment screenshots.
 
-![HTML5](https://img.shields.io/badge/HTML5-0D1117?style=flat-square&logo=html5&logoColor=00FF66)
-![CSS](https://img.shields.io/badge/CSS-0D1117?style=flat-square&logo=css&logoColor=00E5FF)
-![JavaScript](https://img.shields.io/badge/JavaScript-0D1117?style=flat-square&logo=javascript&logoColor=00FF66)
-![GitHub Pages](https://img.shields.io/badge/Live-GitHub%20Pages-0D1117?style=flat-square&logo=githubpages&logoColor=00E5FF)
+<p>
+  <img src="https://img.shields.io/badge/Python-161B22?style=flat-square&logo=python&logoColor=00E5FF" alt="Python" />
+  <img src="https://img.shields.io/badge/FastAPI-161B22?style=flat-square&logo=fastapi&logoColor=00E5FF" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/React-161B22?style=flat-square&logo=react&logoColor=00E5FF" alt="React" />
+  <img src="https://img.shields.io/badge/SQLAlchemy-161B22?style=flat-square&logo=sqlalchemy&logoColor=00E5FF" alt="SQLAlchemy" />
+  <img src="https://img.shields.io/badge/PyNaCl%20(Ed25519)-161B22?style=flat-square" alt="PyNaCl" />
+  <img src="https://img.shields.io/badge/Windows%20OCR-161B22?style=flat-square" alt="Windows OCR" />
+  <img src="https://img.shields.io/badge/Pytest-161B22?style=flat-square&logo=pytest&logoColor=00E5FF" alt="Pytest" />
+</p>
 
-</td>
-<td width="50%" valign="top">
+### 📂 More Projects
 
-### 🎬 [AI-video-summarizer](https://github.com/abhiram-711/AI-video-summarizer)
-AI-powered tool that extracts video content and turns it into concise summaries automatically.
-
-![Python](https://img.shields.io/badge/Python-0D1117?style=flat-square&logo=python&logoColor=00E5FF)
-![AI](https://img.shields.io/badge/AI-Summarization-0D1117?style=flat-square&logoColor=00FF66)
-![LLM](https://img.shields.io/badge/LLM-NLP-0D1117?style=flat-square)
-
-</td>
-</tr>
-</table>
+| Project | What it does | Stack |
+|---|---|---|
+| [**My_portfolio**](https://github.com/abhiram-711/My_portfolio) · [live ↗](https://abhiram-711.github.io/My_portfolio/) | Personal cybersecurity portfolio showcasing security engineering projects, CTF writeups and vulnerability analysis work. | HTML5 · CSS3 · JavaScript |
+| [**AI-video-summarizer**](https://github.com/abhiram-711/AI-video-summarizer) | Automated tool that extracts and summarizes the key insights from video content. | Python · AI / NLP |
 
 ---
 
-## `$ cat ./arsenal.txt`
+## 🧰 Tech Stack
 
-**🔐 Security & SIEM**
+**🔐 Cybersecurity Tools**
 
 <p>
-  <img src="https://img.shields.io/badge/Wazuh-005571?style=for-the-badge&logoColor=white" alt="Wazuh" />
-  <img src="https://img.shields.io/badge/Burp%20Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white" alt="Burp Suite" />
-  <img src="https://img.shields.io/badge/Nmap-0E83CD?style=for-the-badge&logoColor=white" alt="Nmap" />
-  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" alt="Wireshark" />
-  <img src="https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge&logo=metasploit&logoColor=white" alt="Metasploit" />
-  <img src="https://img.shields.io/badge/OWASP%20Top%2010-000000?style=for-the-badge&logo=owasp&logoColor=white" alt="OWASP Top 10" />
-  <img src="https://img.shields.io/badge/Linux%20Admin-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux Administration" />
-  <img src="https://img.shields.io/badge/Kali%20Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white" alt="Kali Linux" />
+  <img src="https://img.shields.io/badge/-Wazuh-00FF66?style=for-the-badge&labelColor=0D1117" alt="Wazuh" />
+  <img src="https://img.shields.io/badge/-Nmap-00FF66?style=for-the-badge&labelColor=0D1117" alt="Nmap" />
+  <img src="https://img.shields.io/badge/-Wireshark-00FF66?style=for-the-badge&logo=wireshark&logoColor=00FF66&labelColor=0D1117" alt="Wireshark" />
+  <img src="https://img.shields.io/badge/-Burp%20Suite-00FF66?style=for-the-badge&logo=burpsuite&logoColor=00FF66&labelColor=0D1117" alt="Burp Suite" />
+  <img src="https://img.shields.io/badge/-Metasploit-00FF66?style=for-the-badge&logo=metasploit&logoColor=00FF66&labelColor=0D1117" alt="Metasploit" />
+  <img src="https://img.shields.io/badge/-Atomic%20Red%20Team-00FF66?style=for-the-badge&labelColor=0D1117" alt="Atomic Red Team" />
 </p>
 
-**💻 Languages & Backend**
+**🧠 Security Concepts & Frameworks**
 
 <p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash" />
-  <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" alt="C" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-663399?style=for-the-badge&logo=css&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/SIEM-00FF66?style=for-the-badge" alt="SIEM" />
+  <img src="https://img.shields.io/badge/SOAR-00FF66?style=for-the-badge" alt="SOAR" />
+  <img src="https://img.shields.io/badge/SOC%20Operations-00FF66?style=for-the-badge" alt="SOC Operations" />
+  <img src="https://img.shields.io/badge/Threat%20Detection-00FF66?style=for-the-badge" alt="Threat Detection" />
+  <img src="https://img.shields.io/badge/Incident%20Response-00FF66?style=for-the-badge" alt="Incident Response" />
+  <img src="https://img.shields.io/badge/Vulnerability%20Assessment-00FF66?style=for-the-badge" alt="Vulnerability Assessment" />
+  <img src="https://img.shields.io/badge/MITRE%20ATT%26CK-00FF66?style=for-the-badge" alt="MITRE ATT&CK" />
+  <img src="https://img.shields.io/badge/Threat%20Intelligence-00FF66?style=for-the-badge" alt="Threat Intelligence" />
 </p>
 
-**🤖 AI, Automation & DevOps**
+**💻 Languages & Core CS**
 
 <p>
-  <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n" />
-  <img src="https://img.shields.io/badge/Llama%203.3%20%2F%20LLMs-0467DF?style=for-the-badge&logo=meta&logoColor=white" alt="Llama 3.3 / LLMs" />
-  <img src="https://img.shields.io/badge/ML%20for%20IDS-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Machine Learning (IDS)" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/-Python-00E5FF?style=for-the-badge&logo=python&logoColor=00E5FF&labelColor=0D1117" alt="Python" />
+  <img src="https://img.shields.io/badge/-C-00E5FF?style=for-the-badge&logo=c&logoColor=00E5FF&labelColor=0D1117" alt="C" />
+  <img src="https://img.shields.io/badge/-Bash-00E5FF?style=for-the-badge&logo=gnubash&logoColor=00E5FF&labelColor=0D1117" alt="Bash" />
+  <img src="https://img.shields.io/badge/-JavaScript-00E5FF?style=for-the-badge&logo=javascript&logoColor=00E5FF&labelColor=0D1117" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/DSA%20%C2%B7%20OS%20%C2%B7%20Computer%20Networks-00E5FF?style=for-the-badge" alt="DSA, OS, Computer Networks" />
+</p>
+
+**☁️ Cloud, Web & DevOps**
+
+<p>
+  <img src="https://img.shields.io/badge/AWS-EC2%20%7C%20S3%20%7C%20IAM-00E5FF?style=for-the-badge&labelColor=0D1117" alt="AWS" />
+  <img src="https://img.shields.io/badge/-FastAPI-00E5FF?style=for-the-badge&logo=fastapi&logoColor=00E5FF&labelColor=0D1117" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/-React-00E5FF?style=for-the-badge&logo=react&logoColor=00E5FF&labelColor=0D1117" alt="React" />
+  <img src="https://img.shields.io/badge/-SQLAlchemy-00E5FF?style=for-the-badge&logo=sqlalchemy&logoColor=00E5FF&labelColor=0D1117" alt="SQLAlchemy" />
+  <img src="https://img.shields.io/badge/-Docker-00E5FF?style=for-the-badge&logo=docker&logoColor=00E5FF&labelColor=0D1117" alt="Docker" />
+  <img src="https://img.shields.io/badge/-Linux-00E5FF?style=for-the-badge&logo=linux&logoColor=00E5FF&labelColor=0D1117" alt="Linux" />
+  <img src="https://img.shields.io/badge/-Git-00E5FF?style=for-the-badge&logo=git&logoColor=00E5FF&labelColor=0D1117" alt="Git" />
+  <img src="https://img.shields.io/badge/-GitHub-00E5FF?style=for-the-badge&logo=github&logoColor=00E5FF&labelColor=0D1117" alt="GitHub" />
 </p>
 
 ---
 
-## `$ ./stats --live`
+## 🏅 Certifications & Education
+
+<p>
+  <img src="https://img.shields.io/badge/Salesforce-Certified%20AI%20Associate%20%C2%B7%20Feb%202025-00FF66?style=for-the-badge&labelColor=0D1117" alt="Salesforce Certified AI Associate" />
+  <img src="https://img.shields.io/badge/AWS%20Academy-Cloud%20Foundations%20Graduate%20%C2%B7%20Feb%202025-00E5FF?style=for-the-badge&labelColor=0D1117" alt="AWS Academy Graduate – Cloud Foundations" />
+  <img src="https://img.shields.io/badge/B.Tech%20CSE%20(Cybersecurity)-SR%20University%20%C2%B7%202023%E2%80%932027-00FF66?style=for-the-badge&labelColor=0D1117" alt="B.Tech CSE (Cybersecurity), SR University" />
+</p>
+
+---
+
+## 🏴 TryHackMe
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=abhiram-711&show_icons=true&include_all_commits=true&count_private=true&hide_border=false&bg_color=0D1117&title_color=00FF66&icon_color=00E5FF&text_color=C9D1D9&border_color=1F6F43&ring_color=00FF66&cache_seconds=21600" alt="GitHub Stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abhiram-711&layout=compact&langs_count=8&bg_color=0D1117&title_color=00FF66&text_color=C9D1D9&border_color=1F6F43&cache_seconds=21600" alt="Top Languages" />
+  <a href="https://tryhackme.com/p/Abhirammaheshwarapu">
+    <img src="https://tryhackme-badges.s3.amazonaws.com/Abhirammaheshwarapu.png" alt="TryHackMe badge for Abhirammaheshwarapu" />
+  </a>
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=abhiram-711&background=0D1117&border=1F6F43&stroke=30363D&ring=00FF66&fire=00E5FF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=00FF66&sideLabels=00E5FF&dates=8B949E" alt="GitHub Streak" />
+  <b>Top 6% globally</b> · <b>72+ labs</b> across Web Security, Networking, Linux, Recon &amp; Privilege Escalation
 </p>
 
-<!-- The public github-readme-stats instance is best-effort. If these cards show a rate-limit error, deploy your own copy on Vercel and swap the domain. Prefer a preset look? Replace the colour params with &theme=tokyonight. -->
+---
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=abhiram-711&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&rank_icon=github&bg_color=0D1117&title_color=00FF66&icon_color=00E5FF&text_color=C9D1D9&ring_color=00FF66" alt="GitHub stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abhiram-711&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=00FF66&text_color=C9D1D9" alt="Top languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=abhiram-711&hide_border=true&background=0D1117&stroke=00E5FF&ring=00FF66&fire=00FF66&currStreakNum=00FF66&currStreakLabel=00E5FF&sideNums=00E5FF&sideLabels=C9D1D9&dates=8B949E" alt="GitHub streak" />
+</p>
 
 ---
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&duration=4000&pause=1500&color=8B949E&center=true&vCenter=true&width=600&lines=%24+exit+0+%E2%80%94+thanks+for+visiting.+Let%27s+build+something+secure." alt="footer" />
+  <code>$ echo "Let's build safer systems together"</code><br/><br/>
+  📫 <a href="mailto:work.abhirammaheshwarapu@gmail.com">work.abhirammaheshwarapu@gmail.com</a> ·
+  🌐 <a href="https://abhiram-711.github.io/My_portfolio/">Portfolio</a> ·
+  💼 <a href="https://www.linkedin.com/in/abhiram-maheshwarapu">LinkedIn</a>
+  <br/><br/>
+  <img src="https://komarev.com/ghpvc/?username=abhiram-711&label=PROFILE%20VIEWS&color=00E5FF&style=flat-square" alt="Profile views" />
 </p>
